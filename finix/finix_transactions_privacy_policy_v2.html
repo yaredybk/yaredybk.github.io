@@ -3,85 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy for Finix Transaction</title>
+    <title>Privacy Policy for Finix Retail &amp; Finix SMS</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             line-height: 1.6;
             margin: 0;
             padding: 20px;
-            color: #333;
+            color: #1e293b;
+            background-color: #f8fafc;
         }
         .container {
             max-width: 800px;
             margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
         }
-        h1 { color: #222; }
+        h1 { color: #0f172a; font-size: 28px; margin-bottom: 5px; }
         h2 {
-            border-bottom: 1px solid #eaeaea;
-            padding-bottom: 5px;
-            margin-top: 30px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+            margin-top: 35px;
+            color: #0f172a;
+            font-size: 20px;
         }
+        h3 { color: #334155; font-size: 16px; margin-top: 20px; }
         code {
-            background-color: #f4f4f4;
+            background-color: #f1f5f9;
+            color: #0369a1;
             padding: 2px 6px;
             border-radius: 4px;
             font-family: monospace;
+            font-size: 14px;
         }
-        .contact-info { background: #f9f9f9; padding: 15px; border-radius: 8px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        .last-updated { color: #64748b; font-size: 14px; margin-bottom: 30px; }
+        .contact-info { background: #f1f5f9; padding: 20px; border-radius: 8px; margin-top: 20px; }
+        .contact-info a { color: #0284c7; text-decoration: none; font-weight: bold; }
+        .contact-info a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Privacy Policy for Finix Transaction</h1>
-        <p><strong>Last Updated:</strong> January 17, 2026</p>
+        <h1>Privacy Policy for Finix Retail &amp; Finix SMS</h1>
+        <div class="last-updated"><strong>Last Updated:</strong> December 27, 2026</div>
 
         <p>
-            This Privacy Policy describes how <strong>Finix Transaction</strong> (the "App"), developed by <strong>finix et</strong> ("we," "us," or "our"), collects, uses, and handles your information. 
-            We are committed to protecting your privacy and ensuring transparency regarding how your data is handled.
+            This Privacy Policy describes how <strong>Finix Retail</strong> and <strong>Finix SMS</strong> (the "App"), developed and operated by <strong>finix et</strong> ("we," "us," or "our"), collects, uses, stores, and protects your information.
+            We are deeply committed to protecting your privacy, maintaining industry-leading security standards, and ensuring total transparency regarding how your data is handled.
         </p>
 
         <h2>1. Information Collection and Use</h2>
-        <p>The App automates financial transaction tracking by reading SMS messages from your financial institutions and forwarding them to a server URL provided by you. The App's functionality is entirely dependent on this data.</p>
+        <p>The App automates retail storefront operations, multi-bank balance tracking, and financial transaction verification by reading and parsing SMS messages from financial institutions (such as CBE, BOA, and Telebirr), synchronizing shop ledgers, and connecting with our secure workspace servers at <code>finix.et</code>.</p>
 
-        <h3>A. SMS Data (Sensitive Information)</h3>
+        <h3>A. SMS Data &amp; Default SMS App Role</h3>
         <ul>
-            <li><strong>What we collect:</strong> The App reads incoming SMS messages. Specifically, it accesses the sender's address and the full text body, which may contain <strong>personal financial information</strong> (e.g., transaction amounts).</li>
-            <li><strong>How we use it:</strong> If a message matches your filters (e.g., sender "CBE"), the App forwards the data to the <strong>Server URL you provide</strong>.</li>
-            <li><strong>Prominent Disclosure:</strong> The App provides a prominent disclosure and requires your explicit consent before accessing SMS data.</li>
+            <li><strong>What we collect:</strong> The App accesses incoming SMS messages (sender address, timestamps, and message body) to detect and parse financial transactions. When configured as your Default SMS App, it also manages your local device inbox and conversations.</li>
+            <li><strong>How we use it:</strong> Transaction SMS messages are parsed on-device and verified. Verified records and shop transaction data are synchronized securely with your Finix workspace ledger.</li>
+            <li><strong>Prominent Disclosure:</strong> The App provides prominent disclosures and requests explicit user consent before accessing SMS messages or requesting Default SMS app role.</li>
         </ul>
 
-        <h3>B. SIM Card & Device Information</h3>
+        <h3>B. Shop &amp; Business Data (Cloud Sync)</h3>
         <ul>
-            <li><strong>What we collect:</strong> We access carrier information (e.g., "ethio telecom") via <code>READ_PHONE_STATE</code>.</li>
-            <li><strong>Purpose:</strong> To ensure messages originate from legitimate mobile carriers. We do not collect or store your phone number, IMEI, or hardware IDs.</li>
+            <li><strong>What we collect:</strong> Transaction ledgers, payment statuses (Pending, Claimed, Verified), inventory records, and shop activity logs.</li>
+            <li><strong>How we use it:</strong> Some of your shop data is processed and stored securely on <strong>Finix servers</strong> to provide cross-device sync, live business pulse dashboards, and cloud workspace management. <strong>Your data is never sold or shared with any third party or advertiser.</strong></li>
         </ul>
 
-        <h2>2. Data Retention and Deletion</h2>
+        <h3>C. SIM Card &amp; Device Information</h3>
+        <ul>
+            <li><strong>What we collect:</strong> Carrier state and phone state information via <code>READ_PHONE_STATE</code>.</li>
+            <li><strong>Purpose:</strong> To detect active SIM cards for dual-SIM message routing and verify mobile carrier legitimacy.</li>
+        </ul>
+
+        <h3>D. Contacts (Optional)</h3>
+        <ul>
+            <li><strong>What we collect:</strong> Contact names and phone numbers via <code>READ_CONTACTS</code> (optional).</li>
+            <li><strong>Purpose:</strong> Used solely to resolve and display saved contact names instead of raw phone numbers in your SMS conversation lists.</li>
+        </ul>
+
+        <h2>2. Security Standards &amp; Data Protection</h2>
         <p>
-            <strong>Local Storage:</strong> If a sync fails, SMS data is stored temporarily in the App's private local database. You can clear this data at any time by clearing the App's cache or uninstalling the App.
+            <strong>finixet takes security as its highest priority</strong> and actively works towards meeting and exceeding industry-standard security measures. All communications between the App and Finix servers are encrypted in transit. Access to your shop and financial data is strictly restricted to your authorized workspace account.
+        </p>
+
+        <h2>3. Data Retention and Deletion</h2>
+        <p>
+            <strong>Local Storage:</strong> Messages and transaction drafts are stored securely in the App's private local database on your device.
         </p>
         <p>
-            <strong>User Account Deletion:</strong> Since this app does not require a cloud account on our servers, we do not store your data centrally. To "delete" your data, simply delete the data from your private server and uninstall the App from your device.
+            <strong>Cloud Storage &amp; Account Deletion:</strong> Shop data stored on our servers is retained as long as your workspace account is active. You may request complete deletion of your account and associated server data at any time by contacting our support team or clearing your workspace.
         </p>
 
-        <h2>3. Data Sharing</h2>
-        <p><strong>We do not share, sell, or rent your personal information to third parties or advertisers.</strong> Data is only transmitted to the server endpoint that <strong>you</strong> explicitly configure in the App settings.</p>
+        <h2>4. Data Sharing &amp; Third Parties</h2>
+        <p>
+            <strong>We do not sell, rent, or trade your personal or financial information to third parties.</strong> Data transmission is strictly limited to your secure Finix cloud workspace (<code>finix.et</code>) for business ledger synchronization.
+        </p>
 
-        <h2>4. Required Permissions</h2>
+        <h2>5. Required &amp; Optional Permissions</h2>
         <ul>
-            <li><code>RECEIVE_SMS</code> & <code>READ_SMS</code>: Required to detect and process transaction alerts.</li>
-            <li><code>READ_PHONE_STATE</code>: Required to verify mobile carrier legitimacy.</li>
-            <li><code>INTERNET</code>: Required to transmit data to your designated server.</li>
+            <li><code>RECEIVE_SMS</code> &amp; <code>READ_SMS</code> / Default SMS Role: Required to detect, parse, and verify bank transaction alerts and manage inbox messages.</li>
+            <li><code>POST_NOTIFICATIONS</code>: Required for real-time transaction alerts, payment verification badges, and offline sync notifications.</li>
+            <li><code>READ_PHONE_STATE</code>: Optional for SIM card detection and carrier validation.</li>
+            <li><code>READ_CONTACTS</code>: Optional for displaying contact names in conversations.</li>
+            <li><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>: Optional to ensure uninterrupted background transaction synchronization.</li>
+            <li><code>INTERNET</code>: Required to sync ledger data and workspace updates with <code>finix.et</code>.</li>
         </ul>
 
-        <h2>5. Children's Privacy</h2>
-        <p>This App is not intended for use by anyone under the age of 18. We do not knowingly collect information from children.</p>
-
-        <h2>6. Contact Us</h2>
+        <h2>6. Children's Privacy</h2>
+        <p>This App is intended for business and retail use and is not directed at children under the age of 18. We do not knowingly collect data from minors.</p>
+		
+		<h2>7. Changes to This Privacy Policy</h2>
+        <p>
+            We reserve the right to update, modify, or amend this Privacy Policy at any time. Any changes will be posted on this page with an updated "Last Updated" date. We encourage you to review this Privacy Policy periodically for any changes. Your continued use of the App after any modifications constitute your acceptance of the revised policy.
+        </p>
+​
+        <h2>8. Contact Us &amp; Official Links</h2>
         <div class="contact-info">
-            <p>If you have questions about this policy, contact us at:</p>
-            <p><strong>Email:</strong> <a href="mailto:finixet@gmail.com">finixet@gmail.com</a></p>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please reach out to us:</p>
+            <ul>
+                <li><strong>Website:</strong> <a href="https://finix.et" target="_blank">finix.et</a></li>
+                <li><strong>Telegram Support:</strong> <a href="https://t.me/finixet" target="_blank">t.me/finixet</a></li>
+                <li><strong>Email:</strong> <a href="mailto:finixet@gmail.com">finixet@gmail.com</a></li>
+            </ul>
         </div>
     </div>
 </body>
